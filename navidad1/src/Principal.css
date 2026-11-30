@@ -1,0 +1,238 @@
+.contendor {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas:
+    "titulo titulo"
+    "menu menu"
+    "contenido redes"
+    "footer footer";
+  max-width: 1100px;
+  margin: 20px auto;
+  border: 2px solid #000000;
+  background-color: #ffffff;
+}
+
+/* Sección de títulos */
+.titulo {
+  grid-area: titulo;
+  background-color: #b91c1c;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 2px solid #000000;
+}
+
+.titulo h1 {
+  margin-bottom: 6px;
+  font-size: 2rem;
+}
+
+.titulo p {
+  font-size: 1rem;
+}
+
+/* Sección del menú */
+.seccion-menu {
+  grid-area: menu;
+  background-color: #15803d;
+  border-bottom: 2px solid #000000;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.enlace {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 4px 10px;
+}
+
+.enlace:hover {
+  text-decoration: underline;
+}
+
+/* Sección de Contenido */
+.contenido {
+  grid-area: contenido;
+  padding: 25px;
+  border-right: 2px solid #000000;
+  min-height: 400px;
+}
+
+/* Sección de Redes Sociales */
+.redes {
+  grid-area: redes;
+  background-color: #f8fafc;
+  padding: 20px;
+}
+
+.tituloredes {
+  color: #b91c1c;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+
+.textosecundario {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 14px;
+}
+
+.listaredes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.boton-red {
+  display: block;
+  padding: 8px 12px;
+  text-align: center;
+  border: 1px solid #000000;
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.boton-red:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Sección de Footer */
+.footer {
+  grid-area: footer;
+  background-color: #1f2937;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #000000;
+}
+
+.footer p {
+  font-size: 0.95rem;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 768px) {
+  .contendor {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "titulo"
+      "menu"
+      "contenido"
+      "redes"
+      "footer";
+  }
+
+  .contenido {
+    border-right: none;
+    border-bottom: 2px solid #000000;
+  }
+}
+/* Enlaces directos dentro de .seccion-menu */
+.seccion-menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 4px 10px;
+}
+
+.seccion-menu a:hover {
+  text-decoration: underline;
+}
+
+/* Cards de Inicio */
+.contenedor-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.card-propia {
+  border: 2px solid #b91c1c;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.card-propia img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-cuerpo {
+  padding: 15px;
+}
+
+/* Carrusel altura fija */
+#carouselNavidad img,
+#carruselNavidad img {
+  height: 320px;
+  object-fit: cover;
+}
+
+/* Grilla de 6 imágenes */
+.grilla-galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.grilla-galeria img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border: 1px solid #000000;
+}
+
+/* Deseos y Estados */
+.form-deseos {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.form-deseos input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #000000;
+}
+
+.form-deseos button,
+.contador-caja button {
+  padding: 8px 14px;
+  background-color: #15803d;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.lista-deseos {
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+.contador-caja {
+  padding: 15px;
+  border: 1px solid #000000;
+  background-color: #f8fafc;
+}
+
+/* Tradiciones */
+.bloque-tradicion {
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  margin-top: 15px;
+}
